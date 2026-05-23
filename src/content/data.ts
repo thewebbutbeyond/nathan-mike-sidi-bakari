@@ -93,6 +93,28 @@ export const LENSES: { slug: Lens; label: string; description: string }[] = [
 
 export const ENTRIES: Entry[] = [
   {
+    slug: "memex",
+    title: "Memex",
+    date: "2026-05-23",
+    type: "product log",
+    status: "active",
+    summary:
+      "A first usable pass at a CV workbench: structured entries, live preview, and a render path that finally made the CV easier to rebuild than to rewrite from scratch.",
+    body: `Memex started as a practical question: can a CV be treated as a living professional memory system instead of a file that has to be rewritten every time the story changes? The answer, after the first usable pass, was yes, but only once the workflow stopped asking the user to think like the schema.
+
+The useful version of the app had one active entry, obvious edit state, a live preview, and a render path that behaved like a product rather than a document template. That mattered more than feature count. Once the app could capture a project, keep it current, and show the effect immediately, the whole thing became useful enough to trust.
+
+The same pass also made the rough edges obvious. The UX still needs a calmer hierarchy, the skills and core-qualifications logic needs to be less noisy, and the rendered CV needs to stay closer to the source narrative while dropping formatting drift. Those are the next design problems, not the first ones.
+
+What I want to keep from this project is the leverage. A small number of structured fields and a disciplined render pipeline already reduced manual layout work and made it easier to hand in a real CV. The next iteration can add a lighter AI layer, but only after the core workflow stays honest.`,
+    lenses: ["engineer", "entrepreneur"],
+    tags: ["cv", "product", "ux", "workflow", "writing", "memex", "iteration"],
+    role: "Product direction, UX iteration, data-model design, CV rendering, and archive framing.",
+    outcome:
+      "Turned a rough CV idea into a usable workbench, produced a real CV without rebuilding it in Word, and clarified the next iteration around cleaner UX and stronger narrative controls.",
+    chefDoeuvre: true,
+  },
+  {
     slug: "ebbinghaus-part-two",
     title: "Ebbinghaus, part two",
     date: "2026-05-02",

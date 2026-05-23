@@ -4,6 +4,8 @@ A personal archive of work, notes, and traces across engineering, entrepreneursh
 
 The site is intentionally closer to a notebook/logbook than a conventional portfolio. It is meant to preserve continuity over time, make work browsable through multiple lenses, and stay public without turning into a conversion surface.
 
+Recent work includes Memex, a CV workbench that turns years of notes and project history into a clearer professional narrative.
+
 ## Structure
 
 - **Home**: portal into the archive, stats, recent entries, and notes.
