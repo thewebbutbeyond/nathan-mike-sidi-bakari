@@ -7,6 +7,11 @@ import ebbinghausFormulaSheetPreview from "@/assets/entries/ebbinghaus/formula-s
 import ebbinghausGeneratedDeck from "@/assets/entries/ebbinghaus/generated-deck.png";
 import ebbinghausReviewAnswer from "@/assets/entries/ebbinghaus/review-answer.png";
 import ebbinghausStudySession from "@/assets/entries/ebbinghaus-part-two/study-session.png";
+import firstRentalFunctionalZone from "@/assets/entries/first-rental-crowdfunding/functional-zone.jpg";
+import firstRentalLockerRoom from "@/assets/entries/first-rental-crowdfunding/locker-room.jpg";
+import firstRentalStrengthRoom from "@/assets/entries/first-rental-crowdfunding/strength-room.jpg";
+import firstRentalTrainingFloor from "@/assets/entries/first-rental-crowdfunding/training-floor.jpg";
+import firstRentalWeightsRoom from "@/assets/entries/first-rental-crowdfunding/weights-room.jpg";
 import mobileRobotReportPdf from "@/assets/entries/mobile-robot-controller/eng5009-mobile-robot-controller-report.pdf?url";
 import mobileRobotEnvironment from "@/assets/entries/mobile-robot-controller/environment.png";
 import mobileRobotFinalStates from "@/assets/entries/mobile-robot-controller/final-states.png";
@@ -92,6 +97,55 @@ export const LENSES: { slug: Lens; label: string; description: string }[] = [
 ];
 
 export const ENTRIES: Entry[] = [
+  {
+    slug: "first-rental-crowdfunding",
+    title: "First rental cash flow",
+    date: "2026-06-04",
+    type: "investment log",
+    status: "active",
+    summary:
+      "A small exposure to an already-rented real-estate asset through a crowdfunding loan, useful for learning how rent-linked payments, locked capital, and contract risk actually feel.",
+    body: `I made my first small step into rental real estate through a crowdfunding project backed by an existing income-generating asset. It is not landlordship in the classic sense. I do not own the building, vote on its operations, or call the tenant. I lend to a project company, and the return is tied to my share of net rents and eventual repayment of the loan.
+
+That distinction matters because the product feels familiar from the outside while the contract behaves differently. My previous real-estate crowdfunding projects were mostly merchant or development operations: higher target returns, a long wait, and a repayment event at the end. Useful, but abstract while the capital is locked.
+
+The rental format changes the tempo. The target return is lower, but the first useful lesson arrives sooner: if rent is actually collected, a small share of it can flow back monthly. It is still risky. Vacancy, unpaid rent, delays, operating problems, a weak sale, or a borrower failure can reduce or erase the expected return and can put capital at risk. The difference is not that the risk disappears. The difference is that the risk is easier to observe.
+
+What I like most is the accessibility. Starting with a small ticket lets me learn the mechanics without pretending I have the cash flow of a full-time investor. I can build the habit, read the documents, understand the timelines, notice the limits, and feel the gap between a target return and money actually arriving.
+
+At this scale, the point is not patrimonial weight. It is a disciplined experiment: keep moving while capital is still limited, widen the kinds of risk I know how to read, and turn small real decisions into better judgment for the next ones.`,
+    lenses: ["investor"],
+    tags: ["real-estate", "crowdfunding", "rental-income", "cash-flow", "learning"],
+    outcome:
+      "Opened a first rental-backed crowdfunding position and turned it into a practical lesson about access, illiquidity, monthly rent-linked income, and contract-level risk.",
+    media: [
+      {
+        kind: "image",
+        src: firstRentalTrainingFloor,
+        alt: "A gym training floor with cardio equipment, strength machines, and people using treadmills.",
+      },
+      {
+        kind: "image",
+        src: firstRentalStrengthRoom,
+        alt: "A strength training room with benches, squat racks, dumbbells, and yellow ceiling details.",
+      },
+      {
+        kind: "image",
+        src: firstRentalFunctionalZone,
+        alt: "A functional training zone with sleds, ropes, rings, racks, and a green sprint track.",
+      },
+      {
+        kind: "image",
+        src: firstRentalLockerRoom,
+        alt: "A dark locker room with black lockers, yellow numbers, mirrors, and sinks.",
+      },
+      {
+        kind: "image",
+        src: firstRentalWeightsRoom,
+        alt: "A weights room with black and yellow machines, loaded plates, and a wall slogan.",
+      },
+    ],
+  },
   {
     slug: "memex",
     title: "Memex",

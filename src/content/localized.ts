@@ -27,6 +27,24 @@ const FR_LENSES: Record<Lens, { label: string; description: string }> = {
 };
 
 const FR_ENTRY_COPY: Record<string, EntryCopy> = {
+  "first-rental-crowdfunding": {
+    title: "Premier cash-flow locatif",
+    type: "journal d'investissement",
+    summary:
+      "J'ai financé une petite part d'un projet immobilier déjà loué via un prêt participatif, surtout pour apprendre ce que signifient loyers mensuels possibles, capital immobilisé et risque réel.",
+    body: `J'ai fait mon premier petit pas dans l'immobilier locatif via un projet de financement participatif adossé à un actif déjà exploité. Ce n'est pas de l'immobilier locatif au sens classique. Je n'achète pas un appartement, je ne deviens pas propriétaire, je ne gère pas de locataire. Je prête à une société de projet, et ma rémunération dépend d'une quote-part de loyers nets, puis du remboursement du prêt.
+
+Cette nuance compte, parce que le produit ressemble de loin à de l'immobilier simple alors que le contrat raconte autre chose. Jusqu'ici, mes investissements immobiliers participatifs étaient surtout des opérations de marchands de biens ou de développement : des rendements cibles plus élevés, mais une temporalité longue, avec beaucoup d'attente avant de voir le remboursement et les intérêts arriver.
+
+Le locatif change le rythme. Le rendement cible est plus bas, mais l'apprentissage arrive plus vite : si les loyers sont effectivement encaissés, une petite part peut revenir mensuellement. Ce n'est pas garanti. Vacance, impayés, retard, problème d'exploitation, revente moins bonne que prévu ou difficulté de l'emprunteur peuvent réduire le rendement attendu, voire mettre le capital à risque. La différence n'est donc pas que le risque disparaît. La différence, c'est qu'il devient plus concret à observer.
+
+Ce qui m'intéresse surtout, c'est l'accessibilité. Quand on est étudiant, ou plus largement quand le cash-flow personnel est limité, l'investissement peut vite avoir l'air réservé aux gens qui ont déjà beaucoup de capital. Les petits tickets permettent d'apprendre sans jouer un rôle. Je peux lire les documents, comprendre les échéances, repérer les limites, et sentir l'écart entre un rendement cible et de l'argent qui arrive vraiment.
+
+À cette échelle, l'intérêt n'est pas patrimonial au sens lourd. C'est une expérience disciplinée : continuer à avancer pendant que le capital reste limité, élargir les risques que je sais lire, et transformer de petites décisions réelles en jugement plus solide pour la suite.`,
+    tags: ["immobilier", "financement-participatif", "locatif", "cash-flow", "apprentissage"],
+    outcome:
+      "Ouverture d'une première position adossée à des revenus locatifs, transformée en apprentissage concret sur l'accès, l'illiquidité, les loyers mensuels non garantis et le risque contractuel.",
+  },
   "ebbinghaus-part-two": {
     title: "Ebbinghaus, partie deux",
     type: "journal produit edtech",
