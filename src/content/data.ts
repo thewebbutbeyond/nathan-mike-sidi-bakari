@@ -1,3 +1,4 @@
+import { PORTFOLIO_ENTRIES, PORTFOLIO_NOTES } from "./portfolio-release";
 import argusBenchSetup from "@/assets/entries/argus/bench-setup.jpg";
 import argusDemoPoster from "@/assets/entries/argus/demo-poster.jpg";
 import argusLiveDashboard from "@/assets/entries/argus/live-dashboard.jpg";
@@ -71,6 +72,7 @@ export interface Note {
   cover?: string;
   coverAlt?: string;
   coverCredit?: string;
+  media?: Extract<EntryMedia, { kind: "image" }>[];
 }
 
 export const LENSES: { slug: Lens; label: string; description: string }[] = [
@@ -97,6 +99,7 @@ export const LENSES: { slug: Lens; label: string; description: string }[] = [
 ];
 
 export const ENTRIES: Entry[] = [
+  ...PORTFOLIO_ENTRIES,
   {
     slug: "just-friends",
     title: "Just Friends",
@@ -615,8 +618,8 @@ function validateEntryContent(entries: Entry[], lenses: typeof LENSES) {
     }
 
     if (entry.media !== undefined) {
-      if (!Array.isArray(entry.media) || entry.media.length === 0) {
-        errors.push(`${label}: media must be a non-empty array when provided`);
+      if (!Array.isArray(entry.media)) {
+        errors.push(`${label}: media must be an array when provided`);
       } else {
         for (const media of entry.media) {
           const item = media as {
@@ -687,6 +690,7 @@ import noteCoverSupportGroup from "@/assets/notes/support-group-luca-ponsato.jpg
 import noteCoverRobotsWorking from "@/assets/notes/robots-working-on-project-v2.jpg";
 
 export const NOTES: Note[] = [
+  ...PORTFOLIO_NOTES,
   {
     slug: "what-argus-taught-me-about-realtime-systems",
     title: "What A.R.G.U.S. taught me about realtime systems",

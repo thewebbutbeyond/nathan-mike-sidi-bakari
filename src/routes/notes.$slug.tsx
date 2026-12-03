@@ -1,3 +1,4 @@
+import { EntryMedia } from "@/components/entry-media";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { Rss } from "lucide-react";
 import type { ReactNode } from "react";
@@ -106,6 +107,8 @@ function NoteDetail() {
               <p key={i}>{renderInline(p)}</p>
             ))}
           </div>
+
+          {n.media && <EntryMedia items={n.media} />}
 
           <div className="mt-12 pt-5 border-t border-rule flex flex-wrap gap-x-3 gap-y-1">
             {n.tags.map((t: string) => (
