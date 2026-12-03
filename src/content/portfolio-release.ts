@@ -44,7 +44,8 @@ export const PORTFOLIO_ENTRIES: Entry[] = [
   {
     slug: "tarquin",
     title: "Tarquin",
-    date: "2026-12-03", // Publication date for an entry without a confirmed day.
+    date: "2026-11",
+    publishedAt: "2026-12-03",
     type: "engineering project",
     status: "in-progress",
     summary: "A four-face Sun sensor for GU Orbit’s Tarquin platform, and an experiment in routing its circuit boards with AI agents.",
@@ -72,7 +73,8 @@ Tarquin made me wonder how far that change could go. A custom CPU or GPU also ta
   {
     slug: "atlas",
     title: "A.T.L.A.S.",
-    date: "2026-12-03", // Publication date for an entry without a confirmed day.
+    date: "2026-11",
+    publishedAt: "2026-12-03",
     type: "infrastructure",
     status: "active",
     summary: "Six machines brought back into service to keep my assistant available and host this portfolio.",
@@ -91,7 +93,8 @@ There’s something satisfying about opening this site on my phone and knowing i
   {
     slug: "kairos",
     title: "K.A.I.R.O.S.",
-    date: "2026-12-03", // Publication date for an entry without a confirmed day.
+    date: "2026-11",
+    publishedAt: "2026-12-03",
     type: "AI system",
     status: "active",
     summary: "My attempt to build a personal AI assistant with a team of agents and a memory they can use.",
@@ -118,7 +121,8 @@ The setup screen for ChatGPT’s Dot gave me a useful checklist for a personal a
   {
     slug: "midas",
     title: "M.I.D.A.S.",
-    date: "2026-12-03", // Publication date for an entry without a confirmed day.
+    date: "2026-11",
+    publishedAt: "2026-12-03",
     type: "research project",
     status: "in-progress",
     summary: "An experiment in whether an AI forecast can hold up as a trading decision.",
@@ -147,6 +151,7 @@ I’m still curious whether I can build a strategy with even a small edge after 
     title:
       "Accelerating structural analysis of topology-optimised structures using machine learning",
     date: "2024-05-02",
+    publishedAt: "2026-12-03",
     type: "research report",
     status: "historical",
     summary: "My first research project tested whether machine learning could speed up a structural simulation in Abaqus.",
@@ -167,7 +172,8 @@ I still think about this when I start a project. If I’m building a car, I want
   {
     slug: "robot-joint-vacuum-testing",
     title: "Vacuum testing of an igus® robotic joint for space-relevant applications",
-    date: "2026-12-03", // Publication date for an entry without a confirmed day.
+    date: "2026-08",
+    publishedAt: "2026-12-03",
     type: "research report",
     status: "historical",
     summary: "For my master’s at Glasgow, I built a test rig and used a thermal model to guide vacuum tests on a commercial robot joint.",
@@ -193,6 +199,7 @@ I finished the experiments and got an A5 for the project. I’d hoped to follow 
     title:
       "Efficient onboard processing: an AI-enabled onboard pre-processing and compression methodology for wildfire risk assessment on small satellites",
     date: "2026-10-08",
+    publishedAt: "2026-12-03",
     type: "research paper",
     status: "historical",
     summary: "I worked on the software that ran GU Orbit’s image segmentation and compression pipeline on a Jetson Nano.",
@@ -222,6 +229,7 @@ Begli presented our paper at the IAC. I want to become a research engineer. For 
     slug: "flow-radio",
     title: "Flow Radio",
     date: "2024-09-24",
+    publishedAt: "2026-12-03",
     type: "radio broadcast",
     status: "historical",
     summary: "Flow Radio played my track Found Me a Queen, featuring Valaga, on Graf’hit 94.9 FM.",
@@ -244,7 +252,8 @@ Valentin, if you ever read this, you mean a lot to me. You’ve always inspired 
   {
     slug: "spacecraft-records",
     title: "Spacecraft Records",
-    date: "2026-12-03", // Publication date for an entry without a confirmed day.
+    date: "",
+    publishedAt: "2026-12-03",
     type: "music label",
     status: "historical",
     summary: "An independent Belgian label built around a simple idea: share the work around a release so artists have more time to write.",
@@ -268,6 +277,7 @@ I put the label on hold to focus on my studies. If I pick it up again, I’d lik
     slug: "project-cres",
     title: "Project Cres",
     date: "2024-07-12",
+    publishedAt: "2026-12-03",
     type: "rocketry project",
     status: "historical",
     summary: "My first rocket: ASPIRE, built with Project Cres at Nottingham and flown at MACH-24.",
@@ -311,7 +321,8 @@ This was the project that made me believe I could do real work as an engineer.`,
   {
     slug: "olanzapine",
     title: "Olanzapine",
-    date: "2026-12-03", // Publication date for an entry without a confirmed day.
+    date: "",
+    publishedAt: "2026-12-03",
     type: "video game",
     status: "historical",
     summary: "A first-person psychological horror game about surviving five nights in an apartment by deciding what deserves your attention.",
@@ -340,7 +351,8 @@ Watching that was my favourite part. You make an apartment and give it rules, an
   {
     slug: "steak",
     title: "My perfect steak",
-    date: "2026-12-03", // Publication date for an entry without a confirmed day.
+    date: "",
+    publishedAt: "2026-12-03",
     type: "cooking",
     status: "historical",
     summary: "A stainless-steel pan, a well-seared crust and pepper sauce made with the browned bits left in the pan.",
@@ -368,7 +380,8 @@ And then there’s what’s left in the pan. I deglaze the browned bits, let the
   {
     slug: "pizza-margherita",
     title: "Pizza Margherita",
-    date: "2026-12-03", // Publication date for an entry without a confirmed day.
+    date: "",
+    publishedAt: "2026-12-03",
     type: "cooking",
     status: "historical",
     summary: "My favourite example of how much flavour Italian cooking gets out of very little fuss.",
@@ -385,7 +398,8 @@ That’s what I love about Italian cooking. For the effort you put in, the numbe
   {
     slug: "butter-chicken",
     title: "Butter chicken",
-    date: "2026-12-03", // Publication date for an entry without a confirmed day.
+    date: "",
+    publishedAt: "2026-12-03",
     type: "cooking",
     status: "historical",
     summary: "A dish I came to know in England, and one that made me glad I’d started cooking the day before.",
@@ -403,7 +417,8 @@ I decided to make butter chicken myself. The version I tried started with a twen
   {
     slug: "full-english-breakfast",
     title: "Full English breakfast",
-    date: "2026-12-03", // Publication date for an entry without a confirmed day.
+    date: "",
+    publishedAt: "2026-12-03",
     type: "cooking",
     status: "historical",
     summary: "Fried egg, sausages, bacon and baked beans on a plate that earns the word ‘full’.",
@@ -419,7 +434,8 @@ I decided to make butter chicken myself. The version I tried started with a twen
   {
     slug: "french-omelette",
     title: "French omelette",
-    date: "2026-12-03", // Publication date for an entry without a confirmed day.
+    date: "",
+    publishedAt: "2026-12-03",
     type: "cooking",
     status: "historical",
     summary: "I’m still learning to make a French omelette. The practice is delicious.",
@@ -433,7 +449,8 @@ I decided to make butter chicken myself. The version I tried started with a twen
   {
     slug: "carbonara",
     title: "Carbonara",
-    date: "2026-12-03", // Publication date for an entry without a confirmed day.
+    date: "",
+    publishedAt: "2026-12-03",
     type: "cooking",
     status: "historical",
     summary: "The first dish I felt I’d mastered, and the one that got me curious about Roman cooking.",

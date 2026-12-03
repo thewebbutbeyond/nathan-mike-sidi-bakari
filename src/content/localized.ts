@@ -1,4 +1,4 @@
-import { ENTRIES, LENSES, NOTES, type Entry, type Lens, type Note } from "@/content/data";
+import { ENTRIES, LENSES, NOTES, formatDate, type Entry, type Lens, type Note } from "@/content/data";
 
 export type Locale = "en" | "fr";
 
@@ -390,13 +390,7 @@ export function formatLocalizedDate(
     long?: boolean;
   },
 ) {
-  if (!opts?.long) return iso.slice(0, 10);
-  return new Date(`${iso}T00:00:00Z`).toLocaleDateString(locale === "fr" ? "fr-FR" : "en-US", {
-    year: "numeric",
-    month: "long",
-    day: "numeric",
-    timeZone: "UTC",
-  });
+  return formatDate(iso, { ...opts, locale });
 }
 
 export function localizedPath(locale: Locale, path: string) {

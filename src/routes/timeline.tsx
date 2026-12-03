@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Container, PageHeader, SiteShell, Tag } from "@/components/site-shell";
-import { formatDate, formatYear, lensLabels, sortedEntries } from "@/content/data";
+import { formatYear, lensLabels, sortedEntries } from "@/content/data";
 
 export const Route = createFileRoute("/timeline")({
   head: () => ({
@@ -24,7 +24,7 @@ function TimelinePage() {
   const all = sortedEntries();
   const byYear = new Map<string, typeof all>();
   for (const a of all) {
-    const y = formatYear(a.date);
+    const y = formatYear(a.date) || "Undated";
     if (!byYear.has(y)) byYear.set(y, []);
     byYear.get(y)!.push(a);
   }
@@ -65,7 +65,7 @@ function TimelinePage() {
                         className="grid grid-cols-[5rem_1fr] sm:grid-cols-[6rem_1fr] gap-x-4 py-3 px-1 hover:bg-secondary/40 transition-colors"
                       >
                         <time className="text-xs text-ink-faint tabular-nums pt-0.5">
-                          {formatDate(a.date).slice(5)}
+                          {a.date.slice(5)}
                         </time>
                         <div>
                           <div className="flex items-baseline gap-2 flex-wrap">

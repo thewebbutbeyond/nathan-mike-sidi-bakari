@@ -46,7 +46,8 @@ export type EntryMedia =
 export interface Entry {
   slug: string;
   title: string;
-  date: string; // ISO
+  date: string; // ISO day or month, or empty when unknown
+  publishedAt?: string;
   type: string;
   status: "active" | "archived" | "in-progress" | "historical" | "draft";
   summary: string;
@@ -539,7 +540,7 @@ function validateEntryContent(entries: Entry[], lenses: typeof LENSES) {
   for (const entry of entries) {
     const label = entry.slug || "(missing slug)";
 
-    for (const field of ["slug", "title", "date", "type", "status", "summary", "body"] as const) {
+    for (const field of ["slug", "title", "type", "status", "summary", "body"] as const) {
       if (!isNonEmptyString(entry[field])) {
         errors.push(`${label}: required field "${field}" must be a non-empty string`);
       }
@@ -551,11 +552,13 @@ function validateEntryContent(entries: Entry[], lenses: typeof LENSES) {
     entrySlugs.add(entry.slug);
 
     if (
-      !/^\d{4}-\d{2}-\d{2}$/.test(entry.date) ||
-      Number.isNaN(new Date(`${entry.date}T00:00:00Z`).getTime()) ||
-      new Date(`${entry.date}T00:00:00Z`).toISOString().slice(0, 10) !== entry.date
+      entry.date !== "" &&
+      (typeof entry.date !== "string" ||
+        !/^\d{4}-(0[1-9]|1[0-2])(?:-\d{2})?$/.test(entry.date) ||
+        (entry.date.length === 10 &&
+          new Date(`${entry.date}T00:00:00Z`).toJSON()?.slice(0, 10) !== entry.date))
     ) {
-      errors.push(`${label}: date must be a valid YYYY-MM-DD value`);
+      errors.push(`${label}: date must be a valid ISO day or month, or empty when unknown`);
     }
 
     if (!ENTRY_STATUSES.has(entry.status)) {
@@ -1370,17 +1373,18 @@ export const ALL_TAGS = Array.from(
   new Set([...ENTRIES.flatMap((a) => a.tags), ...NOTES.flatMap((n) => n.tags)]),
 ).sort();
 
-export function formatDate(iso: string, opts?: { long?: boolean }) {
-  const d = new Date(iso + "T00:00:00Z");
-  if (opts?.long) {
-    return d.toLocaleDateString("en-US", {
-      year: "numeric",
-      month: "long",
-      day: "numeric",
-      timeZone: "UTC",
-    });
-  }
-  return d.toISOString().slice(0, 10);
+export function formatDate(iso: string, opts?: { long?: boolean; locale?: "en" | "fr" }) {
+  const french = opts?.locale === "fr";
+  if (!iso) return french ? "Date inconnue" : "Date unknown";
+  if (!opts?.long) return iso;
+  const hasDay = iso.length === 10;
+  const date = new Date(`${hasDay ? iso : iso + "-01"}T00:00:00Z`);
+  return date.toLocaleDateString(french ? "fr-FR" : "en-US", {
+    year: "numeric",
+    month: "long",
+    day: hasDay ? "numeric" : undefined,
+    timeZone: "UTC",
+  });
 }
 
 export function formatYear(iso: string) {

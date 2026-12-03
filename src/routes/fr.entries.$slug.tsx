@@ -51,7 +51,7 @@ export const Route = createFileRoute("/fr/entries/$slug")({
       { property: "og:title", content: title },
       { property: "og:description", content: entry.summary },
       { property: "og:type", content: "article" },
-      { property: "article:published_time", content: entry.date },
+      { property: "article:published_time", content: entry.publishedAt ?? entry.date },
     ];
     if (mediaImage) {
       meta.push({ property: "og:image", content: mediaImage });
