@@ -86,17 +86,6 @@ export const DRAFT_ENTRIES: Entry[] = [
     tags: [],
   },
   {
-    slug: "just-friends",
-    title: "Just Friends",
-    date: "", // TODO
-    type: "video clip",
-    status: "draft",
-    summary: "A video clip I directed and produced.",
-    body: ``,
-    lenses: ["artist"],
-    tags: [],
-  },
-  {
     slug: "spacecraft-records",
     title: "Spacecraft Records",
     date: "", // TODO
@@ -105,6 +94,28 @@ export const DRAFT_ENTRIES: Entry[] = [
     summary: "An independent music label.",
     body: ``,
     lenses: ["artist", "entrepreneur"],
+    tags: [],
+  },
+  {
+    slug: "project-cres",
+    title: "Project Cres",
+    date: "", // TODO
+    type: "rocketry project",
+    status: "draft",
+    summary: "My first rocket, with Project Cres.",
+    body: ``,
+    lenses: ["engineer"],
+    tags: [],
+  },
+  {
+    slug: "olanzapine",
+    title: "Olanzapine",
+    date: "", // TODO
+    type: "video game",
+    status: "draft",
+    summary: "",
+    body: ``,
+    lenses: ["artist"],
     tags: [],
   },
   {

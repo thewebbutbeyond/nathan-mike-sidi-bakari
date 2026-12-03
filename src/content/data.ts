@@ -98,6 +98,29 @@ export const LENSES: { slug: Lens; label: string; description: string }[] = [
 
 export const ENTRIES: Entry[] = [
   {
+    slug: "just-friends",
+    title: "Just Friends",
+    date: "2022-04-28",
+    type: "music video",
+    status: "archived",
+    summary: "A music video made during a week in Nottingham with Nil Hervé, a friend I met while studying English in Oxford.",
+    body: `I met Nil Hervé in Oxford, near the beginning of a gap year I took after secondary school to study English with EF. He had already been rapping for a while, and I was making music as a way to do something creative alongside everything else. We each had a year to figure out what came next. We spent a lot of it making music together and stayed close after I moved to Nottingham to study and he returned to Paris.
+
+When Nil came to visit me in Nottingham, I played him Just Friends, a track I had been working on. I wrote and performed it as Mike. rn.b made the original production, which Sweaky then sampled. Nil heard the track and suggested we make a video.
+
+I spent the week showing him around. If a place caught our eye, we filmed there or came back with equipment. For the street shots, we put the track on a speaker and I lip-synced. I helped with the direction, but Nil led the direction and production. The finished clip combines those shots with footage from the vlog we were making that week. I was camera-shy, and having the camera around so much took some getting used to.
+
+The part I remember most came once we had all the footage. We put the computer screen up on the TV, opened two beers and started editing. We cut the footage, added visual effects and worked on the sound. We laughed all night without realising how late it had got. When we finished, we looked at the clock: it was six in the morning. We even mention it in the vlog. The tiredness only hit once we realised we had spent the whole night editing a music video.`,
+    lenses: ["artist"],
+    tags: ["music", "music-video", "filmmaking"],
+    role: "Songwriting, vocal performance, on-camera performance, and additional input on direction.",
+    outcome: "Released the music video for Just Friends on YouTube.",
+    links: [
+      { label: "music video", href: "https://youtu.be/VItAWBi_TIU" },
+      { label: "audio", href: "https://youtu.be/EjDxTScEpIY" },
+    ],
+  },
+  {
     slug: "first-rental-crowdfunding",
     title: "First rental cash flow",
     date: "2026-06-04",

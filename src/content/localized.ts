@@ -27,6 +27,20 @@ const FR_LENSES: Record<Lens, { label: string; description: string }> = {
 };
 
 const FR_ENTRY_COPY: Record<string, EntryCopy> = {
+  "just-friends": {
+    type: "clip musical",
+    summary: "Un clip tourné en une semaine à Nottingham avec Nil Hervé, un ami rencontré pendant mon année d’anglais à Oxford.",
+    body: `J’ai rencontré Nil Hervé à Oxford, au début de l’année que j’avais prise après le secondaire pour étudier l’anglais avec EF. Il rappait déjà depuis un moment. De mon côté, la musique me donnait un espace pour créer. On avait chacun un an pour décider de la suite et on en a passé une bonne partie à faire de la musique ensemble. On est restés proches quand je suis parti étudier à Nottingham et qu’il est retourné à Paris.
+
+Quand Nil est venu me voir à Nottingham, je lui ai fait écouter Just Friends, un morceau sur lequel je travaillais. Je l’ai écrit et interprété sous le nom de Mike. rn.b a fait la première prod, que Sweaky a ensuite samplée. Nil a écouté le morceau et m’a proposé d’en faire un clip.
+
+Pendant une semaine, je lui ai fait visiter la ville. Quand un endroit nous plaisait, on filmait sur place ou on revenait avec du matériel. Pour les plans de rue, on lançait le morceau sur une enceinte et je faisais du playback. J’ai donné un coup de main à la réalisation, et Nil a assuré l’essentiel de la réalisation et de la production. Le clip mélange des plans tournés pour l’occasion et des images du vlog qu’on faisait cette semaine-là. Moi qui étais mal à l’aise devant la caméra, j’ai dû m’habituer à l’avoir autour de moi aussi souvent.
+
+Le souvenir qui me reste le plus, c’est le montage. Une fois les rushs réunis, on a affiché l’écran de l’ordi sur la télé, ouvert deux bières et commencé à monter. On a enchaîné les coupes, les effets visuels et le son en rigolant, sans voir la nuit passer. Quand on a fini, on a regardé l’heure : six heures du matin. On le dit même dans le vlog. La fatigue nous est tombée dessus d’un coup, quand on a réalisé qu’on venait de passer la nuit à monter un clip.`,
+    tags: ["musique", "clip", "cinéma"],
+    role: "Écriture et interprétation du morceau, présence à l’écran et contribution à la réalisation.",
+    outcome: "Mise en ligne du clip de Just Friends sur YouTube.",
+  },
   "first-rental-crowdfunding": {
     title: "Premier cash-flow locatif",
     type: "journal d'investissement",
