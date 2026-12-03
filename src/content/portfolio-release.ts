@@ -39,6 +39,14 @@ import irwCamp from "../assets/international-rocket-week/at-camp.jpg";
 import irwTeam from "../assets/international-rocket-week/team-at-night.jpg";
 import irwCampfire from "../assets/international-rocket-week/campfire.jpg";
 import irwMoonlight from "../assets/international-rocket-week/moonlight.jpg";
+import topologyExtracted from "../assets/topology-optimised-structures-ml/figure-10.jpg";
+import topologyParametric from "../assets/topology-optimised-structures-ml/figure-14.jpg";
+import topologyComparison from "../assets/topology-optimised-structures-ml/figure-17.jpg";
+import vacuumModelSequence from "../assets/robot-joint-vacuum-testing/model-sequence.png";
+import wildfireSupervisor from "../assets/wildfire-onboard-processing/supervisory-fsm.png";
+import wildfireDelivery from "../assets/wildfire-onboard-processing/delivery-waterfall.png";
+import wildfireIntegrationExample from "../assets/wildfire-onboard-processing/paper-integration-example.png";
+import wildfireMemoryTraces from "../assets/wildfire-onboard-processing/paper-memory-traces.png";
 
 export const PORTFOLIO_ENTRIES: Entry[] = [
   {
@@ -167,7 +175,11 @@ I still think about this when I start a project. If I’m building a car, I want
     lenses: ["engineer"],
     tags: ["structural analysis", "machine learning", "finite element analysis"],
     related: ["project-cres", "robot-joint-vacuum-testing"],
-    media: [],
+    media: [
+      { kind: "image", src: topologyExtracted, alt: "Irregular T-shaped section extracted from the optimised suspension arm", caption: "The T-shaped section extracted from the optimised arm. Dissertation, figure 10." },
+      { kind: "image", src: topologyParametric, alt: "Simplified T-shaped geometry with a visible finite-element mesh", caption: "The parametric version of the same T-shaped section. Dissertation, figure 14." },
+      { kind: "image", src: topologyComparison, alt: "Abaqus stress plots of the intact control arm and the model using predicted loads", caption: "The reference run is on the left and the run using predicted loads is on the right. The colour scales differ. Dissertation, figure 17." },
+    ],
   },
   {
     slug: "robot-joint-vacuum-testing",
@@ -191,6 +203,7 @@ I finished the experiments and got an A5 for the project. I’d hoped to follow 
     media: [
       { kind: "image", src: vacuumServo, alt: "Feetech servo test assembly on a fixture inside the vacuum chamber", caption: "The lower-cost servo setup used to develop the test method. MSc dissertation, figure 25." },
       { kind: "image", src: vacuumJoint, alt: "Orange and black robotic joint mounted on a blue fixture inside the vacuum chamber", caption: "The igus robot joint installed in the chamber. MSc dissertation, figure 30(a)." },
+      { kind: "image", src: vacuumModelSequence, alt: "Diagram tracing the model from the initial literature-based estimate through servo and robot-joint testing to the prototype digital twin", caption: "The test sequence shows where measurements enter the model. MSc dissertation, figure 14." },
     ],
     related: ["topology-optimised-structures-ml"],
   },
@@ -223,7 +236,12 @@ Begli presented our paper at the IAC. I want to become a research engineer. For 
       { label: "bernd porr’s website", href: "https://www.berndporr.me.uk/" },
       { label: "euan mcgookin at the university of glasgow", href: "https://www.gla.ac.uk/schools/engineering/staff/euanmcgookin/" },
     ],
-    media: [],
+    media: [
+      { kind: "image", src: wildfireSupervisor, alt: "GU Orbit development diagram showing the supervisory state machine, Jetson Nano pipeline, and ground evaluation", caption: "The architecture diagram shows which stages run on the Jetson Nano and how the ground software evaluates the output." },
+      { kind: "image", src: wildfireDelivery, alt: "GU Orbit development plan from specification through requirements, architecture, integration, Jetson testing, and study evidence", caption: "The delivery plan puts tests of the core pipeline before integration with the model and codecs." },
+      { kind: "image", src: wildfireIntegrationExample, alt: "Four panels show the input photo, predicted land-cover labels, selected vegetation, and the reconstructed mask", caption: "One input image, the model’s labels, the selected vegetation, and the reconstructed label map. GU Orbit’s IAC 2026 study, figure 1." },
+      { kind: "image", src: wildfireMemoryTraces, alt: "Four plots of process and available system memory for CCSDS and SVG, each tested alone and in the full pipeline", caption: "Memory use when each encoder ran on its own and in the full pipeline. GU Orbit’s IAC 2026 study, figure 2." },
+    ],
   },
   {
     slug: "flow-radio",
