@@ -9,8 +9,8 @@ type NoteCopy = Partial<Pick<Note, "title" | "summary" | "body" | "tags" | "cove
 
 const FR_LENSES: Record<Lens, { label: string; description: string }> = {
   engineer: {
-    label: "ingénierie",
-    description: "Ce que j'ai conçu, construit, réparé ou rendu plus fiable.",
+    label: "ingénierie-recherche",
+    description: "Ce que j’étudie, conçois, construis et mets à l’épreuve.",
   },
   entrepreneur: {
     label: "entrepreneuriat",

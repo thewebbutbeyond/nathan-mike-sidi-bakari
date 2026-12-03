@@ -76,8 +76,8 @@ export interface Note {
 export const LENSES: { slug: Lens; label: string; description: string }[] = [
   {
     slug: "engineer",
-    label: "Engineering",
-    description: "Things that I designed and built.",
+    label: "Engineering & Research",
+    description: "What I study, design, build, and test.",
   },
   {
     slug: "entrepreneur",
@@ -386,7 +386,7 @@ On top of that implementation work, I led coordination, integrated the final evi
     title: "A.R.G.U.S.",
     date: "2026-04-22",
     type: "embedded systems",
-    status: "active",
+    status: "archived",
     summary:
       "A bench-validated real-time safety supervisor for a robotic arm: camera input, guardian state-machine logic, interlock gating, and servo control on Raspberry Pi 5.",
     body: `A.R.G.U.S. started as a real-time embedded systems brief and became a complete hardware/software safety path for a small robotic arm. The system watches a live camera feed, classifies unsafe colour-layer exposure, and routes every motion command through guardian and interlock logic before it reaches the arm.
